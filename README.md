@@ -67,3 +67,5 @@ File| Description
 👨‍💻 Project Purpose
 
 This project demonstrates practical data analytics skills by combining SQL, Python Pandas, and Power BI to transform raw sales data into useful analytical information.
+Power BI Dashboard
+<img width="1749" height="860" alt="powerbi_dashboard png" src="https://github.com/user-attachments/assets/7ce3e977-3815-4282-bcdf-a46ac5bf440f" />
